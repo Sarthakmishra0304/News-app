@@ -1,0 +1,119 @@
+/* ===== NEWS CARD ===== */
+.news {
+  flex: 1 1 260px;          /* responsive card sizing */
+  max-width: 320px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  row-gap: 12px;
+  border-radius: 8px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+/* Prevent text overflow everywhere inside cards */
+.news h1,
+.news h3,
+.news p {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* Headline styling */
+.news h1,
+.news h3 {
+  font-size: 1.1rem;
+  line-height: 1.4;
+  margin: 6px 0;
+}
+
+/* Description */
+.news p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #333;
+}
+
+/* ===== NEWS IMAGE ===== */
+.news-img {
+  width: 100%;
+  height: 200px;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ddd;
+}
+
+.news-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== SOURCE / META ===== */
+.source {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: gray;
+  font-size: 0.8rem;
+  flex-wrap: wrap;
+}
+
+/* ===== NEWS LIST CONTAINER ===== */
+.news-articles {
+  width: 100%;
+  padding: 30px 5%;
+  background-color: rgb(240, 255, 255);
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+/* ===== HEADER ===== */
+.header {
+  width: 100%;
+  padding: 20px 5%;
+  background-color: rgb(177, 166, 166);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+/* ===== SEARCH INPUT ===== */
+input {
+  width: 260px;
+  max-width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  outline: none;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* ===== MOBILE RESPONSIVENESS ===== */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  input {
+    width: 100%;
+  }
+
+  .news {
+    max-width: 100%;
+  }
+}
